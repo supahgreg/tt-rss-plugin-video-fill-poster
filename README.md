@@ -7,7 +7,7 @@ As a side effect, both video stream and generated poster are cached locally.
 
 ## Installation
 
-1. git clone to ``plugins.local/af_z_video_fill_poster``
+1. git clone to ``plugins.local/af_video_fill_poster``
 2. Enable plugin
 
 ## License

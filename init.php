@@ -1,5 +1,5 @@
 <?php
-class Af_Z_Video_Fill_Poster extends Plugin {
+class Af_Video_Fill_Poster extends Plugin {
 
 	/* @var PluginHost $host */
 	private $host;
@@ -17,7 +17,7 @@ class Af_Z_Video_Fill_Poster extends Plugin {
 		$this->host = $host;
 		$this->cache = new DiskCache("images");
 
-		$host->add_hook($host::HOOK_ARTICLE_FILTER, $this);
+		$host->add_hook($host::HOOK_ARTICLE_FILTER, $this, 100);
 	}
 
 	private function ffmpeg_thumbnail($input_filename, $output_filename) {
